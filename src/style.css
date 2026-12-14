@@ -159,21 +159,15 @@ section.band + section.block { padding-top: clamp(70px, 9vw, 120px); }
 .coches li { display: flex; gap: 12px; text-wrap: pretty; }
 .coches li::before { content: ""; flex: 0 0 22px; height: 22px; margin-top: 2px; border-radius: 50%; background: var(--sarcelle-clair) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.4l2.6 2.6L14 7.4' fill='none' stroke='%230f766e' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 22px no-repeat; }
 
-/* ───── Confidentialité (bande sombre, comme un coffre) ───── */
-.band .head h2 { color: #fff; }
-.band .head p:not(.eyebrow) { color: #b9d2ce; }
-.band .eyebrow { color: #7fdccc; }
-.band .grad { background: linear-gradient(100deg, #7fdccc, #f7a8b2); -webkit-background-clip: text; background-clip: text; }
-.band .lien-fort { color: #7fdccc; }
-.conf-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(30px, 6vw, 80px); align-items: center; }
+/* ───── Confidentialité : grande carte vert d'eau très pâle, dans le ton clair du site ───── */
+.conf-grid { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(30px, 6vw, 80px); align-items: center; padding: clamp(28px, 5vw, 64px); border-radius: 36px; background: linear-gradient(160deg, #e6f4f1 0%, #eef7f4 100%); border: 1px solid #d3ebe5; }
 .conf-grid .head { margin-bottom: 0; }
 .conf-liste { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.conf-liste li { display: flex; flex-direction: column; gap: 14px; padding: 24px; border-radius: 22px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1); }
-.conf-liste h3 { color: #fff; font-size: 19px; margin-bottom: 6px; }
-.conf-liste p { color: #b9d2ce; font-size: 16px; }
-.c-ico { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; background: rgba(127, 220, 204, .14); }
-.c-ico svg { width: 24px; height: 24px; fill: none; stroke: #7fdccc; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-#confidentialite { background: radial-gradient(60% 70% at 100% 0%, rgba(15, 118, 110, .55), transparent 60%), radial-gradient(50% 60% at 0% 100%, rgba(236, 93, 110, .16), transparent 60%), var(--encre); }
+.conf-liste li { display: flex; flex-direction: column; gap: 14px; padding: 24px; border-radius: 22px; background: var(--blanc); border: 1px solid #d3ebe5; box-shadow: 0 18px 36px -28px rgba(18, 48, 47, .35); }
+.conf-liste h3 { color: var(--encre); font-size: 19px; margin-bottom: 6px; }
+.conf-liste p { color: var(--gris); font-size: 16px; }
+.c-ico { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; background: var(--sarcelle-clair); }
+.c-ico svg { width: 24px; height: 24px; fill: none; stroke: var(--sarcelle); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
 /* ───── Premium ───── */
 .offres { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 20px; align-items: start; }
