@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MICI Compagnon — Suivi Crohn &amp; RCH, vos données sur votre téléphone</title>
+<meta name="description" content="MICI Compagnon vous aide à suivre votre maladie de Crohn ou votre RCH : injections, symptômes, bilans, rapport pour le médecin. Sans compte, sans publicité, vos données restent sur votre téléphone. Bientôt sur Google Play.">
+<meta name="theme-color" content="#0f766e">
+<link rel="canonical" href="https://mici.mrdigitalsolutions.fr/">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MICI Compagnon">
+<meta property="og:url" content="https://mici.mrdigitalsolutions.fr/">
+<meta property="og:title" content="MICI Compagnon — Suivi Crohn &amp; RCH">
+<meta property="og:description" content="Injections, symptômes, bilans. Vos données restent sur votre téléphone. Bientôt sur Google Play.">
+<meta property="og:image" content="https://mici.mrdigitalsolutions.fr/img/partage.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MICI Compagnon — Suivi Crohn &amp; RCH">
+<meta name="twitter:description" content="Injections, symptômes, bilans. Vos données restent sur votre téléphone. Bientôt sur Google Play.">
+<meta name="twitter:image" content="https://mici.mrdigitalsolutions.fr/img/partage.jpg">
+<link rel="preload" href="fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/instrument-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  /* Polices hébergées sur le site (licence SIL OFL) : aucun appel à un service extérieur */
+  @font-face { font-family: "Bricolage"; font-style: normal; font-display: optional; font-weight: 600 800; font-stretch: 80% 100%; src: url(fonts/bricolage-latin.woff2) format("woff2-variations"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  @font-face { font-family: "Bricolage"; font-style: normal; font-display: optional; font-weight: 200 800; font-stretch: 75% 100%; src: url(fonts/bricolage-latin-ext.woff2) format("woff2-variations"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C4,U+2C60-2C7F,U+A720-A7FF; }
+  @font-face { font-family: "Instrument"; font-style: normal; font-display: swap; font-weight: 400 700; src: url(fonts/instrument-latin.woff2) format("woff2-variations"); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  @font-face { font-family: "Instrument"; font-style: normal; font-display: swap; font-weight: 400 700; src: url(fonts/instrument-latin-ext.woff2) format("woff2-variations"); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C4,U+2C60-2C7F,U+A720-A7FF; }
+</style>
+<script>
+  /* Animations seulement sur ordinateur avec souris, et jamais si le mouvement réduit est demandé */
+  (function () {
+    var d = document.documentElement;
+    d.classList.remove('no-js'); d.classList.add('js');
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches && matchMedia('(min-width: 1024px) and (pointer: fine)').matches) {
+      d.classList.add('anim');
+      setTimeout(function () { d.classList.add('anim-pret'); }, 2500);
+    }
+  })();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"MICI Compagnon","alternateName":"IBD Companion","operatingSystem":"Android","applicationCategory":"MedicalApplication","inLanguage":["fr","en"],"url":"https://mici.mrdigitalsolutions.fr/","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"publisher":{"@type":"Organization","name":"MR Digital Solutions","url":"https://mrdigitalsolutions.fr/","email":"contact@mrdigitalsolutions.fr"}}
+</script>
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body id="top">
+<a class="evitement" href="#contenu" data-en="Skip to content">Aller au contenu</a>
+
+<header class="top" id="top-bar">
+  <div class="bar">
+    <a class="brand" href="#top"><picture><source type="image/webp" srcset="img/logo-64.webp 1x, img/logo-128.webp 2x"><img src="img/logo-256.png" width="40" height="40" alt=""></picture><span data-en="IBD <b>Companion</b>">MICI <b>Compagnon</b></span></a>
+    <nav class="links" aria-label="Navigation">
+      <a class="lien-souligne" href="#fonctions" data-en="Features">Fonctions</a>
+      <a class="lien-souligne" href="#confidentialite" data-en="Privacy">Confidentialité</a>
+      <a class="lien-souligne" href="#premium">Premium</a>
+      <a class="lien-souligne" href="#actualite" data-en="News">Actualité</a>
+      <a class="lien-souligne" href="#contact">Contact</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Langue / Language">
+      <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn primary cta-mini" href="https://www.facebook.com/profile.php?id=61596434231213" target="_blank" rel="noopener"><span data-en="Get notified">Être prévenu</span></a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg></button>
+    <nav class="sheet" id="sheet" aria-label="Menu">
+      <a href="#fonctions" data-en="Features">Fonctions</a>
+      <a href="#confidentialite" data-en="Privacy">Confidentialité</a>
+      <a href="#premium">Premium</a>
+      <a href="#actualite" data-en="News">Actualité</a>
+      <a href="#faq" data-en="FAQ">Questions</a>
+      <a href="#contact">Contact</a>
+      <a class="btn primary" href="https://www.facebook.com/profile.php?id=61596434231213" target="_blank" rel="noopener"><span data-en="Get notified of the release">Être prévenu de la sortie</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+  <!-- ───── Héros ───── -->
+  <section class="hero">
+    <div class="halo" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="wrap hero-grid">
+      <div class="hero-texte">
+        <p class="eyebrow reveal" data-en="Crohn’s disease · Ulcerative colitis">Maladie de Crohn · RCH</p>
+        <h1 class="hero-titre" data-en="Your IBD, <em class='grad'>tracked simply.</em>">Votre MICI, <em class="grad">suivie simplement.</em></h1>
+        <p class="lead reveal" data-en="IBD Companion helps you track your Crohn’s disease or ulcerative colitis day to day, simply and privately.">MICI Compagnon vous aide à suivre votre maladie de Crohn ou votre rectocolite hémorragique (RCH) au quotidien, simplement et en toute confidentialité.</p>
+        <p class="signature reveal" data-en="Created by a patient, for patients.">Créée par un patient, pour les patients.</p>
+        <div class="cta reveal">
+          <span class="btn play bientot" role="note"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 2.3 13.4 12l-9.8 9.7c-.4-.2-.6-.7-.6-1.2V3.5c0-.5.2-1 .6-1.2Z"/><path fill="#ffce00" d="m16.7 8.7-3.3 3.3 3.3 3.3 3.8-2.2c.9-.5.9-1.7 0-2.2l-3.8-2.2Z"/><path fill="#00f076" d="M3.6 2.3c.3-.2.8-.2 1.2 0l11.9 6.4-3.3 3.3-9.8-9.7Z"/><path fill="#f6475d" d="m13.4 12 3.3 3.3-11.9 6.4c-.4.2-.9.2-1.2 0l9.8-9.7Z"/></svg><span class="play-txt"><small data-en="Coming soon on">Bientôt sur</small>Google Play</span></span></span>
+          <a class="btn fb aimant" href="https://www.facebook.com/profile.php?id=61596434231213" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12Z"/></svg><span data-en="Get notified of the release">Être prévenu de la sortie</span></span></a>
+          
+        </div>
+        <ul class="trust reveal">
+          <li data-en="No account">Sans compte</li>
+          <li data-en="No ads">Sans publicité</li>
+          <li data-en="Works offline">Fonctionne sans internet</li>
+          <li>Français &amp; English</li>
+        </ul>
+      </div>
+      <div class="hero-visuel" aria-hidden="false">
+        <figure class="tel t-gauche"><picture><source type="image/avif" srcset="img/opt/journal-430.avif 430w, img/opt/journal-860.avif 860w" sizes="(max-width: 680px) 40vw, 240px"><img src="img/opt/journal-430.webp" srcset="img/opt/journal-430.webp 430w, img/opt/journal-860.webp 860w" sizes="(max-width: 680px) 40vw, 240px" width="430" height="732" alt="Journal du jour : douleurs, fatigue et transit notés en quelques secondes" data-en-alt="Daily journal: pain, fatigue and bowel movements logged in seconds" loading="eager" decoding="async"></picture></figure>
+        <figure class="tel t-centre"><picture><source type="image/avif" srcset="img/opt/injections-430.avif 430w, img/opt/injections-860.avif 860w" sizes="(max-width: 680px) 52vw, 320px"><img src="img/opt/injections-430.webp" srcset="img/opt/injections-430.webp 430w, img/opt/injections-860.webp 860w" sizes="(max-width: 680px) 52vw, 320px" width="430" height="732" alt="Calendrier : prochaine injection et zone recommandée" data-en-alt="Calendar: next injection and recommended site" fetchpriority="high" decoding="async"></picture></figure>
+        <figure class="tel t-droite"><picture><source type="image/avif" srcset="img/opt/bilans-430.avif 430w, img/opt/bilans-860.avif 860w" sizes="(max-width: 680px) 40vw, 240px"><img src="img/opt/bilans-430.webp" srcset="img/opt/bilans-430.webp 430w, img/opt/bilans-860.webp 860w" sizes="(max-width: 680px) 40vw, 240px" width="430" height="732" alt="Bilans biologiques : CRP, calprotectine, ALAT, ASAT" data-en-alt="Lab results: CRP, calprotectin, ALT, AST" loading="eager" decoding="async"></picture></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── Actualité ───── -->
+  <section class="block" id="actualite">
+    <div class="wrap">
+      <article class="news reveal">
+        <div class="news-tete">
+          <span class="news-badge" data-en="News">Actualité</span>
+          <time datetime="2026-12" data-en="December 2026">Décembre 2026</time>
+        </div>
+        <h2 data-en="IBD Companion is coming soon to <em class='grad'>Google Play.</em>">MICI Compagnon arrive bientôt sur <em class="grad">Google Play.</em></h2>
+        <p class="news-lead" data-en="The app will soon be available on Android, free, with optional Premium features. Your data stays on your phone: no account, no server, no ads.">L’application sera bientôt disponible sur Android, gratuitement, avec des options Premium facultatives. Vos données restent sur votre téléphone : pas de compte, pas de serveur, pas de publicité.</p>
+        <div class="news-grid">
+          <div class="news-col">
+            <h3 data-en="You used the web version?">Vous utilisiez la version web&nbsp;?</h3>
+            <p data-en="The data of the website and of the app are separate. On release day, move your history in three steps:">Les données du site et celles de l’application sont séparées. Le jour de la sortie, transférez votre historique en trois étapes&nbsp;:</p>
+            <ol class="etapes">
+              <li><b data-en="Back up">Sauvegardez</b> <span data-en="your data to a file from the website (Settings).">vos données dans un fichier depuis le site (Réglages).</span></li>
+              <li><b data-en="Install">Installez</b> <span data-en="IBD Companion from Google Play.">MICI Compagnon depuis Google Play.</span></li>
+              <li><b data-en="Restore">Restaurez</b> <span data-en="your file in the app (Settings).">votre fichier dans l’application (Réglages).</span></li>
+            </ol>
+          </div>
+          <div class="news-col news-actions">
+            <span class="btn play bientot" role="note"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 2.3 13.4 12l-9.8 9.7c-.4-.2-.6-.7-.6-1.2V3.5c0-.5.2-1 .6-1.2Z"/><path fill="#ffce00" d="m16.7 8.7-3.3 3.3 3.3 3.3 3.8-2.2c.9-.5.9-1.7 0-2.2l-3.8-2.2Z"/><path fill="#00f076" d="M3.6 2.3c.3-.2.8-.2 1.2 0l11.9 6.4-3.3 3.3-9.8-9.7Z"/><path fill="#f6475d" d="m13.4 12 3.3 3.3-11.9 6.4c-.4.2-.9.2-1.2 0l9.8-9.7Z"/></svg><span class="play-txt"><small data-en="Coming soon on">Bientôt sur</small>Google Play</span></span></span>
+            <a class="btn fb" href="https://www.facebook.com/profile.php?id=61596434231213" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12Z"/></svg><span data-en="Follow the Facebook page">Suivre la page Facebook</span></span></a>
+            <p class="petit" data-en="Follow the Facebook page to be told on release day. The app will first be available on Android.">Suivez la page Facebook pour être prévenu le jour de la sortie. L’application sera d’abord disponible sur Android.</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ───── Fonctions ───── -->
+  <section class="block" id="fonctions">
+    <div class="wrap">
+      <div class="head center reveal">
+        <p class="eyebrow" data-en="Features">Fonctions</p>
+        <h2 data-en="Everything in one place, <em class='grad'>a few seconds a day.</em>">Tout au même endroit, <em class="grad">quelques secondes par jour.</em></h2>
+      </div>
+
+      <div class="fonction reveal">
+        <div class="f-texte">
+          <span class="f-icone" aria-hidden="true">💉</span>
+          <h3 data-en="Biologics and treatments">Biothérapie et traitements</h3>
+          <ul class="coches">
+            <li data-en="Injection calendar (Humira, Stelara, Skyrizi, Entyvio…) and oral treatments">Calendrier des injections (Humira, Yuflima, Stelara, Skyrizi, Entyvio…) et traitements oraux</li>
+            <li data-en="Injection site rotation (thighs, abdomen)">Rotation des zones d’injection (cuisses, ventre)</li>
+            <li data-en="Reminders the day before and on the day, even when the app is closed · pen stock">Rappels la veille et le jour J, même appli fermée · stock de stylos</li>
+          </ul>
+        </div>
+        <figure class="tel"><picture><source type="image/avif" srcset="img/opt/calendrier-430.avif 430w, img/opt/calendrier-860.avif 860w" sizes="(max-width: 680px) 70vw, 300px"><img src="img/opt/calendrier-430.webp" srcset="img/opt/calendrier-430.webp 430w, img/opt/calendrier-860.webp 860w" sizes="(max-width: 680px) 70vw, 300px" width="430" height="732" alt="Calendrier du mois avec les injections réalisées" data-en-alt="Monthly calendar with completed injections" loading="lazy" decoding="async"></picture></figure>
+      </div>
+
+      <div class="fonction inverse reveal">
+        <div class="f-texte">
+          <span class="f-icone" aria-hidden="true">📅</span>
+          <h3 data-en="Symptom journal">Journal de symptômes</h3>
+          <ul class="coches">
+            <li data-en="Stools, blood, abdominal and joint pain, fatigue, fever: a few seconds a day">Selles, sang, douleurs digestives et articulaires, fatigue, fièvre&nbsp;: en quelques secondes par jour</li>
+            <li data-en="Indicative Harvey-Bradshaw score (Crohn’s)">Score indicatif de Harvey-Bradshaw (Crohn)</li>
+          </ul>
+        </div>
+        <figure class="tel"><picture><source type="image/avif" srcset="img/opt/journal-430.avif 430w, img/opt/journal-860.avif 860w" sizes="(max-width: 680px) 70vw, 300px"><img src="img/opt/journal-430.webp" srcset="img/opt/journal-430.webp 430w, img/opt/journal-860.webp 860w" sizes="(max-width: 680px) 70vw, 300px" width="430" height="732" alt="Journal du jour avec les curseurs de symptômes" data-en-alt="Daily journal with symptom sliders" loading="lazy" decoding="async"></picture></figure>
+      </div>
+
+      <div class="fonction reveal">
+        <div class="f-texte">
+          <span class="f-icone" aria-hidden="true">🧪</span>
+          <h3 data-en="Labs and vaccines">Bilans et vaccins</h3>
+          <ul class="coches">
+            <li data-en="Enter your blood test results">Saisie de vos résultats de prise de sang</li>
+            <li data-en="Vaccination record suited to immunosuppressive treatments">Carnet de vaccination adapté aux traitements immunosuppresseurs</li>
+          </ul>
+        </div>
+        <figure class="tel"><picture><source type="image/avif" srcset="img/opt/bilans-430.avif 430w, img/opt/bilans-860.avif 860w" sizes="(max-width: 680px) 70vw, 300px"><img src="img/opt/bilans-430.webp" srcset="img/opt/bilans-430.webp 430w, img/opt/bilans-860.webp 860w" sizes="(max-width: 680px) 70vw, 300px" width="430" height="732" alt="Bilans biologiques avec la courbe de CRP" data-en-alt="Lab results with the CRP chart" loading="lazy" decoding="async"></picture></figure>
+      </div>
+
+      <div class="fonction inverse reveal">
+        <div class="f-texte">
+          <span class="f-icone" aria-hidden="true">🆘</span>
+          <h3 data-en="Emergency card, breathing break, wellbeing tips">Carte urgence, pause respiration, conseils bien-être</h3>
+          <p data-en="The emergency card is always with you, in French and English, even offline.">La carte urgence est toujours sur vous, en français et en anglais, même sans internet.</p>
+        </div>
+        <figure class="tel"><picture><source type="image/avif" srcset="img/opt/urgence-430.avif 430w, img/opt/urgence-860.avif 860w" sizes="(max-width: 680px) 70vw, 300px"><img src="img/opt/urgence-430.webp" srcset="img/opt/urgence-430.webp 430w, img/opt/urgence-860.webp 860w" sizes="(max-width: 680px) 70vw, 300px" width="430" height="732" alt="Carte urgence toilettes et priorité, en français et en anglais" data-en-alt="Emergency toilet and priority card, in French and English" loading="lazy" decoding="async"></picture></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── Confidentialité ───── -->
+  <section class="block band" id="confidentialite">
+    <div class="wrap conf-grid">
+      <div class="head reveal">
+        <p class="eyebrow" data-en="Privacy">Confidentialité</p>
+        <h2 data-en="Your data stays <em class='grad'>on your phone.</em>">Vos données restent <em class="grad">sur votre téléphone.</em></h2>
+        <p data-en="Your health is nobody else’s business. IBD Companion was designed so that your data never leaves your phone.">Votre santé ne regarde que vous. MICI Compagnon est conçue pour que vos données ne quittent jamais votre téléphone.</p>
+        <a class="lien-souligne lien-fort" href="https://mrdigitalsolutions.fr/confidentialite/mici-compagnon.html" target="_blank" rel="noopener" data-en="Read the privacy policy (French)">Lire la politique de confidentialité</a>
+      </div>
+      <ul class="conf-liste">
+        <li class="reveal"><span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 9.5 4-1.2 7-5 7-9.5V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><div><h3 data-en="No account, no server">Pas de compte, pas de serveur</h3><p data-en="You don’t sign up anywhere. Your entries are stored only in the app, on your phone.">Vous ne vous inscrivez nulle part. Vos saisies sont enregistrées uniquement dans l’appli, sur votre téléphone.</p></div></li>
+        <li class="reveal"><span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/></svg></span><div><h3 data-en="No ads">Pas de publicité</h3><p data-en="No advertising, and no sale of data.">Aucune publicité, et aucune vente de données.</p></div></li>
+        <li class="reveal"><span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 8.8a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><path d="M3 3l18 18"/></svg></span><div><h3 data-en="Works offline">Fonctionne sans internet</h3><p data-en="The app works even without a connection.">L’appli fonctionne même sans connexion.</p></div></li>
+        <li class="reveal"><span class="c-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></span><div><h3 data-en="Backup to a file">Sauvegarde dans un fichier</h3><p data-en="Back up to a file whenever you want, for example when you change phone.">Sauvegarde dans un fichier quand vous le souhaitez, par exemple pour changer de téléphone.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ───── Premium ───── -->
+  <section class="block" id="premium">
+    <div class="wrap">
+      <div class="head center reveal">
+        <p class="eyebrow">MICI Premium</p>
+        <h2 data-en="Free for every day. <em class='grad'>Premium if you need more.</em>">Gratuite au quotidien. <em class="grad">Premium si vous voulez aller plus loin.</em></h2>
+        <p data-en="Without Premium your data is never locked: it stays on your phone and in your backups.">Sans Premium, vos données ne sont jamais bloquées&nbsp;: elles restent sur votre téléphone et dans vos sauvegardes.</p>
+      </div>
+      <div class="offres">
+        <div class="offre reveal">
+          <h3 data-en="Free">Gratuite</h3>
+          <ul class="coches">
+            <li data-en="Injection calendar, site rotation and reminders">Calendrier des injections, rotation des zones et rappels</li>
+            <li data-en="Symptom journal and Harvey-Bradshaw score">Journal de symptômes et score de Harvey-Bradshaw</li>
+            <li data-en="Lab results entry and vaccination record">Saisie des bilans et carnet de vaccination</li>
+            <li data-en="Emergency card, breathing break, wellbeing tips">Carte urgence, pause respiration, conseils bien-être</li>
+            <li data-en="Backup and restore">Sauvegarde et restauration</li>
+          </ul>
+        </div>
+        <div class="offre plus reveal">
+          <span class="badge" data-en="Optional">Facultatif</span>
+          <h3>MICI Premium</h3>
+          <ul class="coches">
+            <li data-en="Import results from your lab’s PDF (read on your phone)">Import des bilans depuis le PDF du laboratoire (lu sur le téléphone)</li>
+            <li data-en="Charts for CRP, calprotectin, white cells, liver enzymes…">Courbes CRP, calprotectine, leucocytes, transaminases…</li>
+            <li data-en="A clear PDF report for appointments">Rapport PDF clair à montrer en consultation</li>
+            <li data-en="Full journal history and reports over any period">Historique complet du journal et rapports sur la période de votre choix</li>
+            <li data-en="Trigger foods: the foods often followed by difficult days">Aliments déclencheurs&nbsp;: les aliments souvent suivis de jours difficiles</li>
+            <li data-en="Tests and appointments (colonoscopy, MRI, blood tests…) with reminders">Examens et rendez-vous (coloscopie, IRM, prise de sang…) avec rappels</li>
+            <li data-en="Notes &amp; questions for your doctor, ready for the appointment">Notes &amp; questions pour le médecin, prêtes pour la consultation</li>
+          </ul>
+          <div class="prix">
+            <div><b>1,99&nbsp;€</b><span data-en="per month">par mois</span></div>
+            <div><b>14,99&nbsp;€</b><span data-en="per year">par an</span></div>
+            <div><b>29,99&nbsp;€</b><span data-en="lifetime, one payment">à vie, en une fois</span></div>
+          </div>
+          <p class="petit" data-en="Prices incl. VAT in France, paid through Google Play. Subscriptions renew automatically and can be cancelled at any time from Google Play.">Prix TTC en France, payés via Google Play. Les abonnements se renouvellent automatiquement et se résilient à tout moment depuis Google Play.</p>
+        </div>
+      </div>
+      <figure class="rapport reveal">
+        <div class="tel"><picture><source type="image/avif" srcset="img/opt/rapport-430.avif 430w, img/opt/rapport-860.avif 860w" sizes="(max-width: 680px) 70vw, 300px"><img src="img/opt/rapport-430.webp" srcset="img/opt/rapport-430.webp 430w, img/opt/rapport-860.webp 860w" sizes="(max-width: 680px) 70vw, 300px" width="430" height="732" alt="Bilan mensuel et rapport médecin, export PDF" data-en-alt="Monthly summary and doctor report, PDF export" loading="lazy" decoding="async"></picture></div>
+        <figcaption data-en="A PDF report ready for your doctor.">Un rapport PDF prêt pour votre médecin.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ───── Avertissement ───── -->
+  <section class="block" id="avertissement">
+    <div class="wrap">
+      <div class="alerte reveal" role="note">
+        <span class="a-ico" aria-hidden="true">⚠️</span>
+        <p data-en="IBD Companion is a personal organisation tool. It makes no diagnosis, is not a medical device and does not replace the advice of your doctor or care team.">MICI Compagnon est un outil d’organisation personnelle. Il ne pose aucun diagnostic, n’est pas un dispositif médical et ne remplace pas l’avis de votre médecin ou de votre équipe soignante.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── FAQ ───── -->
+  <section class="block" id="faq">
+    <div class="wrap faq-grid">
+      <div class="head reveal">
+        <p class="eyebrow" data-en="FAQ">Questions</p>
+        <h2 data-en="Frequently asked <em class='grad'>questions.</em>">Les questions <em class="grad">fréquentes.</em></h2>
+      </div>
+      <div class="faq reveal">
+        <details><summary data-en="Is the app free?">L’application est-elle gratuite&nbsp;?</summary><p data-en="Yes. The everyday tracking is free and without ads. MICI Premium is optional and adds PDF import, charts, the doctor report, trigger foods, appointments and the full history.">Oui. Le suivi au quotidien est gratuit et sans publicité. MICI Premium est facultatif et ajoute l’import PDF, les courbes, le rapport médecin, les aliments déclencheurs, les rendez-vous et l’historique complet.</p></details>
+        <details><summary data-en="Where is my data stored?">Où sont stockées mes données&nbsp;?</summary><p data-en="Only on your phone. There is no account and no server: nobody else can see your entries.">Uniquement sur votre téléphone. Il n’y a ni compte ni serveur&nbsp;: personne d’autre ne voit vos saisies.</p></details>
+        <details><summary data-en="How do I change phone?">Comment changer de téléphone&nbsp;?</summary><p data-en="Back up your data to a file in Settings, copy the file to your new phone, then restore it in the app.">Sauvegardez vos données dans un fichier depuis les Réglages, copiez ce fichier sur le nouveau téléphone, puis restaurez-le dans l’application.</p></details>
+        <details><summary data-en="When will it be available?">Quand sera-t-elle disponible&nbsp;?</summary><p data-en="Very soon on Google Play. Follow the Facebook page to be told on release day.">Très bientôt sur Google Play. Suivez la page Facebook pour être prévenu le jour de la sortie.</p></details>
+        <details><summary data-en="Is it available on iPhone?">Est-elle disponible sur iPhone&nbsp;?</summary><p data-en="The app will first be available on Android, on Google Play.">L’application sera d’abord disponible sur Android, sur Google Play.</p></details>
+        <details><summary data-en="Does it replace my doctor?">Remplace-t-elle mon médecin&nbsp;?</summary><p data-en="No. It is a personal organisation tool: it makes no diagnosis and is not a medical device. It helps you prepare your appointments.">Non. C’est un outil d’organisation personnelle&nbsp;: elle ne pose aucun diagnostic et n’est pas un dispositif médical. Elle vous aide à préparer vos consultations.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───── Contact (même construction que mrdigitalsolutions.fr) ───── -->
+  <section class="block" id="contact" aria-labelledby="contact-titre">
+    <div class="wrap contact-grid">
+      <div class="contact-cote reveal">
+        <h2 id="contact-titre">Contact</h2>
+        <p class="contact-intro" data-en="A question, an idea or a bug in the app? Write to us.">Une question, une idée ou un bug sur l’application&nbsp;? Écrivez-nous.</p>
+        <ul class="contact-autres">
+          <li><a class="ca-lien" href="mailto:contact@mrdigitalsolutions.fr?subject=MICI%20Compagnon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>contact@mrdigitalsolutions.fr</a></li>
+          <li><a class="ca-lien ca-messenger" href="https://m.me/61596434231213" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2C6.36 2 2 6.13 2 11.7c0 2.91 1.19 5.44 3.14 7.17.16.14.26.35.27.57l.05 1.78a.8.8 0 0 0 1.12.71l1.98-.88c.17-.07.36-.09.53-.04.91.25 1.88.39 2.91.39 5.64 0 10-4.13 10-9.7S17.64 2 12 2Z"/><path fill="#7a3ff2" d="m6 14.54 2.94-4.66a1.5 1.5 0 0 1 2.17-.4l2.34 1.75a.6.6 0 0 0 .72 0l3.16-2.4c.42-.32.97.18.69.63l-2.94 4.66a1.5 1.5 0 0 1-2.17.4l-2.34-1.75a.6.6 0 0 0-.72 0l-3.16 2.4c-.42.32-.97-.18-.69-.63Z"/></svg>Messenger</a></li>
+          <li><a class="ca-lien ca-facebook" href="https://www.facebook.com/profile.php?id=61596434231213" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12Z"/></svg><span data-en="Facebook page">Page Facebook</span></a></li>
+        </ul>
+      </div>
+      <div class="formulaire-carte reveal">
+        <form id="formContact" novalidate>
+          <div class="champs">
+            <div class="champ"><input id="f-nom" name="nom" autocomplete="name" required maxlength="100" placeholder=" " aria-describedby="e-nom"><label for="f-nom" data-en="Name *">Nom *</label><small class="champ-err" id="e-nom" data-en="Enter your name.">Indiquez votre nom.</small></div>
+            <div class="champ"><input id="f-email" name="email" type="email" autocomplete="email" required maxlength="160" placeholder=" " aria-describedby="e-email"><label for="f-email">E-mail *</label><small class="champ-err" id="e-email" data-en="Check your email address.">Vérifiez votre adresse e-mail.</small></div>
+          </div>
+          <div class="champ champ-select"><select id="f-sujet" name="sujet"><option value="Question" data-en="Question">Question</option><option value="Idée" data-en="Idea">Idée</option><option value="Bug" data-en="Bug">Bug</option><option value="Autre" data-en="Other">Autre</option></select><label for="f-sujet" data-en="Your message is about">Votre message concerne</label></div>
+          <div class="champ champ-message"><textarea id="f-message" name="message" rows="5" required maxlength="4000" placeholder=" " aria-describedby="e-message"></textarea><label for="f-message">Message *</label><small class="champ-err" id="e-message" data-en="Your message is a bit short.">Votre message est un peu court.</small></div>
+          <label class="piege" aria-hidden="true">Site<input name="site" tabindex="-1" autocomplete="off"></label>
+          <button class="btn primary btn-envoyer" type="submit"><span data-en="Send the message">Envoyer le message</span></button>
+          <p class="form-etat" id="formEtat" role="status"></p>
+          <p class="form-note" data-en="Please do not include personal medical information. Your message is only used to reply to you and is not stored on the site.">N’indiquez pas d’informations médicales personnelles. Votre message sert uniquement à vous répondre et n’est pas conservé sur le site.</p>
+        </form>
+        <div class="form-succes" hidden tabindex="-1">
+          <span class="succes-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 12.5 4 4 8-9"/></svg></span>
+          <p class="succes-titre" data-en="Message sent">Message envoyé</p>
+          <p data-en="Thank you, your message has been sent. We will reply by email.">Merci, votre message a bien été envoyé. Nous vous répondrons par e-mail.</p>
+          <button type="button" class="btn ghost form-nouveau"><span data-en="Write another message">Écrire un autre message</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-main">
+      <div class="f-brand">
+        <a class="brand" href="#top"><picture><source type="image/webp" srcset="img/logo-64.webp 1x, img/logo-128.webp 2x"><img src="img/logo-256.png" width="40" height="40" alt="" loading="lazy"></picture><span data-en="IBD <b>Companion</b>">MICI <b>Compagnon</b></span></a>
+        <p data-en="Crohn’s &amp; UC tracker: injections, symptoms, labs. Private data on your phone.">Suivi Crohn &amp; RCH&nbsp;: injections, symptômes, bilans. Données privées, sans compte.</p>
+      </div>
+      <div class="f-col">
+        <h3 data-en="The app">L’appli</h3>
+        <a class="lien-souligne" href="#fonctions" data-en="Features">Fonctions</a>
+        <a class="lien-souligne" href="#premium">Premium</a>
+        <a class="lien-souligne" href="#actualite" data-en="News">Actualité</a>
+        <a class="lien-souligne" href="https://www.facebook.com/profile.php?id=61596434231213" target="_blank" rel="noopener" data-en="Facebook page">Page Facebook</a>
+      </div>
+      <div class="f-col">
+        <h3 data-en="Help">Aide</h3>
+        <a class="lien-souligne" href="#faq" data-en="FAQ">Questions fréquentes</a>
+        <a class="lien-souligne" href="#contact" data-en="Contact us">Nous contacter</a>
+        <a class="lien-souligne" href="https://mrdigitalsolutions.fr/confidentialite/mici-compagnon.html" target="_blank" rel="noopener" data-en="Privacy policy">Confidentialité</a>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© <span id="year">2026</span> MICI Compagnon · <span data-en="Made by">Une réalisation</span> <a class="lien-souligne" href="https://mrdigitalsolutions.fr/" target="_blank" rel="noopener">MR Digital Solutions</a></span>
+      <nav class="f-liens" aria-label="Informations légales">
+        <a class="lien-souligne" href="mentions-legales.html" data-en-href="legal-notice.html" data-en="Legal notice">Mentions légales</a>
+        <a class="lien-souligne" href="https://mrdigitalsolutions.fr/confidentialite/mici-compagnon.html" target="_blank" rel="noopener" data-en="Privacy">Confidentialité</a>
+      </nav>
+      <a class="f-up" href="#top"><span data-en="Back to top">Haut de page</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m0 0-6 6m6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
