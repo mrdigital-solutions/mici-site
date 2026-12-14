@@ -31,6 +31,7 @@ function appliquer(next) {
   alts.forEach((el) => { el.alt = next === 'en' ? el.dataset.enAlt : el.dataset.frAlt; });
   liens.forEach((el) => { el.setAttribute('href', next === 'en' ? el.dataset.enHref : el.dataset.frHref); });
   document.title = titres[next];
+  document.dispatchEvent(new CustomEvent('langue-apres'));
   $$('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === next)));
   try { localStorage.setItem('mici-site-lang', next); } catch (e) { /* rien */ }
 }
@@ -120,6 +121,56 @@ addEventListener('scroll', () => {
     b.disabled = false;
   });
   $('.form-nouveau').addEventListener('click', () => { succes.hidden = true; f.hidden = false; f.elements.nom.focus(); });
+})();
+
+/* ───── Captures : agrandir au clic (Échap, flèches, glisser ou clic à côté pour fermer) ───── */
+(() => {
+  const tels = $$('.tel').filter((t) => t.querySelector('img'));
+  if (!tels.length || !window.HTMLDialogElement) return;
+  const vues = [];
+  tels.forEach((t) => {
+    const img = t.querySelector('img');
+    let i = vues.findIndex((v) => v.img.src === img.src);
+    if (i < 0) { i = vues.length; vues.push({ img }); }
+    t.dataset.vue = i;
+  });
+  const boite = document.createElement('dialog');
+  boite.className = 'zoom-boite';
+  boite.innerHTML = '<figure><img alt="" decoding="async"><figcaption></figcaption></figure><button type="button" class="zoom-prec">‹</button><button type="button" class="zoom-suiv">›</button><button type="button" class="zoom-fermer">×</button>';
+  document.body.append(boite);
+  const grande = $('img', boite), legende = $('figcaption', boite);
+  const [prec, suiv, fermer] = $$('button', boite);
+  const en = () => root.lang === 'en';
+  let n = 0;
+  function montrer(i) {
+    n = (i + vues.length) % vues.length;
+    const img = vues[n].img;
+    grande.src = img.src.replace('-430.', '-860.');
+    grande.alt = img.alt;
+    legende.textContent = `${img.alt} · ${n + 1} / ${vues.length}`;
+    prec.setAttribute('aria-label', en() ? 'Previous screenshot' : 'Capture précédente');
+    suiv.setAttribute('aria-label', en() ? 'Next screenshot' : 'Capture suivante');
+    fermer.setAttribute('aria-label', en() ? 'Close' : 'Fermer');
+  }
+  const etiquettes = () => tels.forEach((t) => t.setAttribute('aria-label', (en() ? 'Enlarge: ' : 'Agrandir : ') + t.querySelector('img').alt));
+  etiquettes();
+  document.addEventListener('langue-apres', etiquettes);
+  tels.forEach((t) => {
+    t.classList.add('zoomable');
+    t.tabIndex = 0;
+    t.setAttribute('role', 'button');
+    const ouvrir = () => { montrer(+t.dataset.vue); boite.showModal(); };
+    t.addEventListener('click', ouvrir);
+    t.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); ouvrir(); } });
+  });
+  prec.addEventListener('click', () => montrer(n - 1));
+  suiv.addEventListener('click', () => montrer(n + 1));
+  fermer.addEventListener('click', () => boite.close());
+  boite.addEventListener('click', (e) => { if (e.target === boite) boite.close(); });
+  boite.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') montrer(n - 1); else if (e.key === 'ArrowRight') montrer(n + 1); });
+  let x0 = null;
+  boite.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  boite.addEventListener('touchend', (e) => { if (x0 === null) return; const d = e.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(d) > 50) montrer(n + (d < 0 ? 1 : -1)); });
 })();
 
 const annee = $('#year'); if (annee) annee.textContent = String(Math.max(2026, new Date().getFullYear()));
