@@ -213,6 +213,7 @@ details p { color: var(--gris); padding: 0 50px 24px 0; font-size: 17px; line-he
 .contact-cote h2 { font-size: clamp(2.4rem, 5vw, 3.8rem); font-weight: 800; margin: 14px 0 16px; }
 .contact-intro { font-size: 1.15rem; color: var(--gris); max-width: 38ch; margin-bottom: 26px; }
 .contact-autres { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.contact-autres .ca-mail { flex-basis: 100%; }
 .ca-lien { display: inline-flex; align-items: center; gap: 9px; padding: 10px 16px; border-radius: 999px; background: var(--blanc); border: 1px solid var(--ligne); text-decoration: none; font-weight: 600; font-size: 15px; color: var(--encre); transition: border-color .3s, background .3s, color .3s; overflow-wrap: anywhere; }
 .ca-lien:hover { border-color: var(--sarcelle); color: var(--sarcelle); }
 .ca-lien svg { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
