@@ -146,6 +146,40 @@ section.band + section.block { padding-top: clamp(70px, 9vw, 120px); }
 .btn.play.iphone { background: var(--sarcelle); }
 .btn.play.iphone::before { background: var(--encre); }
 .news-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; justify-content: center; }
+/* Nouveautés */
+.versions { margin: 0; padding: 0; list-style: none; }
+.version { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 20px 48px; padding: 30px 0; border-top: 1px solid var(--ligne-forte); }
+.version-tete h3 { font-size: 24px; }
+.version-tete time { display: block; margin-top: 4px; color: var(--gris); font-size: 15px; }
+.version ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+.version ul li { position: relative; padding-left: 22px; color: var(--gris); }
+.version ul li::before { content: ""; position: absolute; left: 0; top: .62em; width: 8px; height: 8px; border-radius: 50%; background: var(--sarcelle); }
+.version ul b { color: var(--encre); }
+.puce { margin-left: 4px; padding: 3px 9px; border-radius: 99px; background: var(--sarcelle-clair); color: var(--sarcelle); font: 600 12.5px var(--corps); white-space: nowrap; }
+@media (max-width: 680px) { .version { grid-template-columns: minmax(0, 1fr); } }
+
+/* iPhone dessiné : écran d'accueil avec l'icône MICI */
+.iphone-dessin { position: relative; width: 230px; aspect-ratio: 9 / 18.6; margin: 30px auto 0; padding: 8px; border-radius: 46px; background: linear-gradient(145deg, #46545a, #12201f 30%, #0b1615 70%, #55646a); box-shadow: var(--ombre-tel); }
+.iphone-dessin::before, .iphone-dessin::after { content: ""; position: absolute; width: 3px; border-radius: 3px; background: #2b3a3b; }
+.iphone-dessin::before { left: -3px; top: 24%; height: 34px; box-shadow: 0 44px 0 #2b3a3b; }
+.iphone-dessin::after { right: -3px; top: 28%; height: 56px; }
+.ip-ecran { position: relative; height: 100%; overflow: hidden; border-radius: 38px; color: #fff; background: radial-gradient(120% 60% at 90% 0%, #f7a072 0%, transparent 60%), radial-gradient(120% 70% at 0% 45%, #ec5d6e 0%, transparent 55%), linear-gradient(170deg, #14908a, #0f5f74 60%, #123a5e); }
+.ip-barre { position: relative; display: flex; justify-content: space-between; align-items: center; padding: 12px 20px 0 24px; font-size: 12px; }
+.ip-barre i { position: absolute; left: 50%; top: 9px; width: 66px; height: 20px; margin-left: -33px; border-radius: 99px; background: #050b0b; }
+.ip-barre svg { display: block; width: 40px; height: 12px; }
+.ip-grille { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px 12px; padding: 38px 16px 0; align-items: start; }
+.ip-grille i, .ip-dock i { aspect-ratio: 1; border-radius: 24%; background: rgba(255, 255, 255, .2); }
+.ip-mici { position: relative; z-index: 1; grid-column: 2 / span 2; grid-row: 2 / span 2; text-align: center; }
+.ip-mici img { display: block; width: 100%; height: auto; border-radius: 24%; box-shadow: 0 0 0 4px rgba(255, 255, 255, .9), 0 16px 30px -10px rgba(0, 0, 0, .6); }
+.ip-mici em { display: block; margin-top: 9px; font: 600 14px var(--corps); text-shadow: 0 1px 4px rgba(0, 0, 0, .4); }
+.ip-dock { position: absolute; left: 10px; right: 10px; bottom: 10px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 11px; padding: 10px; border-radius: 28px; background: rgba(255, 255, 255, .22); }
+.ip-dock i { background: rgba(255, 255, 255, .34); }
+@media (min-width: 1021px) {
+  .news-iphone { display: grid; grid-template-columns: minmax(0, 1fr) 270px; column-gap: 64px; }
+  .news-iphone > * { grid-column: 1; }
+  .news-iphone .iphone-dessin { grid-column: 2; grid-row: 1 / span 4; align-self: center; width: 270px; margin: 0; }
+  .news-iphone .news-grid { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+}
 
 /* ───── Fonctions ───── */
 .fonction { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(28px, 6vw, 90px); align-items: center; padding: clamp(28px, 4vw, 44px) 0; }
