@@ -140,6 +140,11 @@ section.band + section.block { padding-top: clamp(70px, 9vw, 120px); }
 .etapes li { counter-increment: e; position: relative; padding: 12px 14px 12px 52px; border-radius: 14px; background: var(--creme-2); }
 .etapes li::before { content: counter(e); position: absolute; left: 14px; top: 13px; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--sarcelle); color: #fff; font: 700 14px var(--titre); }
 .etapes b { color: var(--encre); }
+.news-iphone { background: linear-gradient(135deg, #fff 0%, #eef8f5 100%); }
+.news-iphone .news-badge { background: var(--sarcelle); }
+.ico-partage { width: 20px; height: 20px; vertical-align: -4px; color: var(--sarcelle); }
+.btn.play.iphone { background: var(--sarcelle); }
+.btn.play.iphone::before { background: var(--encre); }
 .news-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; justify-content: center; }
 
 /* ───── Fonctions ───── */
