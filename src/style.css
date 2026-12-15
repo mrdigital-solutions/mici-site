@@ -64,9 +64,6 @@ figure { margin: 0; }
 .btn.play { border: 0; color: #fff; background: #12302f; min-height: 58px; padding: 0 24px 0 20px; box-shadow: 0 14px 30px -14px rgba(18, 48, 47, .8); }
 .btn.play::before { background: var(--sarcelle); }
 .btn.play svg { width: 26px; height: 26px; }
-.btn.bientot { cursor: default; background: #fff; color: var(--encre); border: 1.5px dashed var(--ligne-forte); box-shadow: none; }
-.btn.bientot::before { display: none; }
-.btn.bientot:hover { color: var(--encre); border-color: var(--ligne-forte); }
 .play-txt { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.1; font-size: 19px; font-weight: 700; font-family: var(--titre); letter-spacing: -.01em; }
 .play-txt small { font: 500 12px var(--corps); letter-spacing: .02em; opacity: .85; }
 .btn.fb { border: 0; background: #0866ff; color: #fff; box-shadow: 0 12px 26px -12px rgba(24, 119, 242, .7); }
