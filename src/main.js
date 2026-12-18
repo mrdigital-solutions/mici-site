@@ -145,7 +145,8 @@ addEventListener('scroll', () => {
   function montrer(i) {
     n = (i + vues.length) % vues.length;
     const img = vues[n].img;
-    grande.src = img.src.replace('-430.', '-860.');
+    grande.src = img.dataset.grand || img.src.replace('-430.', '-860.');
+    boite.classList.toggle('zoom-papier', Boolean(img.dataset.grand));
     grande.alt = img.alt;
     legende.textContent = `${img.alt} · ${n + 1} / ${vues.length}`;
     prec.setAttribute('aria-label', en() ? 'Previous screenshot' : 'Capture précédente');

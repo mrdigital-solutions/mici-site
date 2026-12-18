@@ -244,13 +244,32 @@
           <h3 data-en="Labs and vaccines">Bilans et vaccins</h3>
           <ul class="coches">
             <li data-en="Enter your blood test results">Saisie de vos résultats de prise de sang</li>
+            <li data-en="A curve for each test: CRP, calprotectin, liver enzymes, blood count, blood sugar (glucose, HbA1c)…">Une courbe pour chaque analyse&nbsp;: CRP, calprotectine, bilan hépatique, NFS, glycémie et HbA1c…</li>
+            <li data-en="“All markers” view: every test on one chart, one colour each">Vue «&nbsp;Tous les marqueurs&nbsp;»&nbsp;: toutes vos analyses sur un même graphique, chacune de sa couleur</li>
             <li data-en="Vaccination record suited to immunosuppressive treatments">Carnet de vaccination adapté aux traitements immunosuppresseurs</li>
           </ul>
         </div>
-        <figure class="tel"><picture><source type="image/avif" srcset="img/opt/bilans-430.avif 430w, img/opt/bilans-860.avif 860w" sizes="(max-width: 680px) 70vw, 300px"><img src="img/opt/bilans-430.webp" srcset="img/opt/bilans-430.webp 430w, img/opt/bilans-860.webp 860w" sizes="(max-width: 680px) 70vw, 300px" width="430" height="732" alt="Bilans biologiques avec la courbe de CRP" data-en-alt="Lab results with the CRP chart" loading="lazy" decoding="async"></picture></figure>
+        <figure class="tel"><picture><source type="image/avif" srcset="img/opt/bilans-tous-430.avif 430w, img/opt/bilans-tous-860.avif 860w" sizes="(max-width: 680px) 70vw, 300px"><img src="img/opt/bilans-tous-430.webp" srcset="img/opt/bilans-tous-430.webp 430w, img/opt/bilans-tous-860.webp 860w" sizes="(max-width: 680px) 70vw, 300px" width="430" height="732" alt="Évolution de tous les marqueurs sur un même graphique, une couleur par analyse" data-en-alt="All markers on one chart, one colour per test" loading="lazy" decoding="async"></picture></figure>
       </div>
 
       <div class="fonction inverse reveal">
+        <div class="f-texte">
+          <span class="f-icone" aria-hidden="true">📄</span>
+          <h3 data-en="A report for your doctor">Un compte rendu pour le médecin</h3>
+          <ul class="coches">
+            <li data-en="A clear PDF of the period you choose: treatment, symptoms, lab results">Un PDF clair sur la période de votre choix&nbsp;: traitement, symptômes, bilans</li>
+            <li data-en="For each test, the history of your previous results and a small chart">Pour chaque analyse, l’historique de vos derniers résultats et une petite courbe</li>
+            <li data-en="Your questions for the appointment, ready to show">Vos questions pour la consultation, prêtes à montrer</li>
+          </ul>
+          <p class="petit rapport-note" data-en="Sample report with fictitious data.">Exemple de rapport avec des données fictives.</p>
+        </div>
+        <div class="rapport-duo">
+          <figure class="tel papier"><picture><source type="image/avif" srcset="img/opt/rapport-exemple-600.avif 600w, img/opt/rapport-exemple-1200.avif 1200w" sizes="(max-width: 680px) 86vw, 400px"><img data-grand="img/opt/rapport-exemple-1200.webp" src="img/opt/rapport-exemple-600.webp" srcset="img/opt/rapport-exemple-600.webp 600w, img/opt/rapport-exemple-1200.webp 1200w" sizes="(max-width: 680px) 86vw, 400px" width="600" height="742" alt="Exemple de page du rapport PDF : bilans biologiques avec l’historique et l’évolution des marqueurs" data-en-alt="Sample PDF report page: lab results with history and marker trends" loading="lazy" decoding="async"></picture></figure>
+          <figure class="tel rapport-tel"><picture><source type="image/avif" srcset="img/opt/rapport-430.avif 430w, img/opt/rapport-860.avif 860w" sizes="(max-width: 680px) 38vw, 190px"><img src="img/opt/rapport-430.webp" srcset="img/opt/rapport-430.webp 430w, img/opt/rapport-860.webp 860w" sizes="(max-width: 680px) 38vw, 190px" width="430" height="732" alt="Bilan mensuel et rapport médecin, export PDF" data-en-alt="Monthly summary and doctor report, PDF export" loading="lazy" decoding="async"></picture></figure>
+        </div>
+      </div>
+
+      <div class="fonction reveal">
         <div class="f-texte">
           <span class="f-icone" aria-hidden="true">🆘</span>
           <h3 data-en="Emergency card, breathing break, wellbeing tips">Carte urgence, pause respiration, conseils bien-être</h3>
@@ -303,8 +322,8 @@
           <h3>MICI Premium</h3>
           <ul class="coches">
             <li data-en="Import results from your lab’s PDF (read on your phone)">Import des bilans depuis le PDF du laboratoire (lu sur le téléphone)</li>
-            <li data-en="Charts for CRP, calprotectin, white cells, liver enzymes…">Courbes CRP, calprotectine, leucocytes, transaminases…</li>
-            <li data-en="A clear PDF report for appointments">Rapport PDF clair à montrer en consultation</li>
+            <li data-en="Charts for CRP, calprotectin, white cells, liver enzymes, blood sugar…, and all markers on one chart">Courbes CRP, calprotectine, leucocytes, transaminases, glycémie…, et tous les marqueurs sur un même graphique</li>
+            <li data-en="A clear PDF report for appointments, with the history of your results">Rapport PDF clair à montrer en consultation, avec l’historique de vos bilans</li>
             <li data-en="Full journal history and reports over any period">Historique complet du journal et rapports sur la période de votre choix</li>
             <li data-en="Trigger foods: the foods often followed by difficult days">Aliments déclencheurs&nbsp;: les aliments souvent suivis de jours difficiles</li>
             <li data-en="Tests and appointments (colonoscopy, MRI, blood tests…) with reminders">Examens et rendez-vous (coloscopie, IRM, prise de sang…) avec rappels</li>
@@ -318,10 +337,6 @@
           <p class="petit" data-en="Prices incl. VAT in France, paid through Google Play on Android, or by card through Stripe on iPhone, iPad and computer. Subscriptions renew automatically and can be cancelled at any time, from Google Play or in the app. Premium on Android and Premium on iPhone are separate purchases.">Prix TTC en France, payés via Google Play sur Android, ou par carte via Stripe sur iPhone, iPad et ordinateur. Les abonnements se renouvellent automatiquement et se résilient à tout moment, depuis Google Play ou dans l’application. Le Premium Android et le Premium iPhone s’achètent séparément.</p>
         </div>
       </div>
-      <figure class="rapport reveal">
-        <div class="tel"><picture><source type="image/avif" srcset="img/opt/rapport-430.avif 430w, img/opt/rapport-860.avif 860w" sizes="(max-width: 680px) 70vw, 300px"><img src="img/opt/rapport-430.webp" srcset="img/opt/rapport-430.webp 430w, img/opt/rapport-860.webp 860w" sizes="(max-width: 680px) 70vw, 300px" width="430" height="732" alt="Bilan mensuel et rapport médecin, export PDF" data-en-alt="Monthly summary and doctor report, PDF export" loading="lazy" decoding="async"></picture></div>
-        <figcaption data-en="A PDF report ready for your doctor.">Un rapport PDF prêt pour votre médecin.</figcaption>
-      </figure>
     </div>
   </section>
 
