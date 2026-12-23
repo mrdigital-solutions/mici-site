@@ -145,6 +145,8 @@ section.band + section.block { padding-top: clamp(70px, 9vw, 120px); }
 .ico-partage { width: 20px; height: 20px; vertical-align: -4px; color: var(--sarcelle); }
 .btn.play.iphone { background: var(--sarcelle); }
 .btn.play.iphone::before { background: var(--encre); }
+/* Téléphones étroits : « Ouvrir l’application web » tient sur une seule ligne */
+@media (max-width: 440px) { .news-actions .btn.play { padding: 0 18px 0 16px; } .news-actions .play-txt { font-size: clamp(13px, 8.5vw - 14px, 19px); white-space: nowrap; } }
 .news-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; justify-content: center; }
 /* Nouveautés */
 .versions { margin: 0; padding: 0; list-style: none; }
